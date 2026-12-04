@@ -91,7 +91,7 @@
    "dets": 100,
    "fp16": false,
    "file": "M3_crate.pt",
-   "about": "Logo-aware model (ignores logos, labels, handling symbols), further trained on labelled crate photos (4 Dec). Not stored in git - put M3_crate.pt in models/",
+   "about": "Logo-aware model (ignores logos, labels, handling symbols), further trained on labelled crate photos (4 Dec)",
    "sha256": "1efe1ac582f6259cbf52b9b22ec4e105dadaf45a316672b964f3d75a45ba6f44"
   }
  },
@@ -155,7 +155,6 @@
     "M3"
    ],
    "threshold": 0.09496,
-   "needs_file": "models/M3_crate.pt",
    "note": "Single logo-aware model trained on crate photos. Threshold 0.095 is a starting point - raise it (e.g. 0.3-0.6) if it puts too many boxes on new crates."
   }
  },

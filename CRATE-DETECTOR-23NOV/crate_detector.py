@@ -16,7 +16,7 @@ Modes (all recall numbers on our validation set, threshold set so <= 6 of 36 hea
   ensemble          4 models (best on ALL sizes)          all 41.7% | big 56.7%         | ~150 ms
   bigdefect         4 models (best on BIG defects)        all 40.8% | big 67.8%         | ~150 ms
   single_bigdefect  1 model  (big-defect model alone)     all 32.3% | big 56.7%         |  ~45 ms
-  m3                1 model  (logo-aware, trained on crate photos; needs models/M3_crate.pt - not in git)
+  m3                1 model  (logo-aware, trained on crate photos; stored as parts like the others)
 Needs: torch, torchvision, numpy, pillow  (+ ultralytics only for mode "ensemble").
 """
 import json, os, collections

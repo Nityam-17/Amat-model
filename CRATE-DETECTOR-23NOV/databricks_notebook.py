@@ -12,7 +12,7 @@
 # MAGIC ```
 # MAGIC Modes: `single` (1 model, fastest) · `ensemble` (4 models, best all sizes, needs ultralytics) ·
 # MAGIC `bigdefect` (4 models, best on big defects) · `single_bigdefect` (1 big-defect model) ·
-# MAGIC `m3` (1 logo-aware model trained on crate photos; copy `M3_crate.pt` into `models/` first). See GUIDE.txt.
+# MAGIC `m3` (1 logo-aware model trained on crate photos). See GUIDE.txt.
 
 # COMMAND ----------
 # CELL 0 - install, ONLY if the cluster has no torch / torchvision (ultralytics only for MODE "ensemble").
@@ -23,7 +23,7 @@
 # COMMAND ----------
 # ===================== CELL 1 - LOAD (the only cell you must run) =====================
 PKG  = "/Workspace/Users/<you>/Amat-model/CRATE-DETECTOR-23NOV"   # folder that contains crate_detector.py + config.json + models/
-MODE = "bigdefect"                                                # "single" | "ensemble" | "bigdefect" | "single_bigdefect" | "m3" (m3: put M3_crate.pt in models/ first)
+MODE = "bigdefect"                                                # "single" | "ensemble" | "bigdefect" | "single_bigdefect" | "m3"
 DROP = []                                                         # e.g. ["Water damage"] to hide that class
 import sys; sys.path.append(PKG)
 from crate_detector import CrateDetector

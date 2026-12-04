@@ -37,7 +37,7 @@ THE MODES (pick one)
     ensemble         fr + cur + A16 + y32   (y32 is YOLO -> needs the ultralytics package)
     bigdefect        mB + B + mBfull + C12  (Faster R-CNN only, no ultralytics needed)
     single_bigdefect mB
-    m3               M3  (file models/M3_crate.pt - see 'MODE m3' below)
+    m3               M3  (see 'MODE m3' below)
   For 2+ models, boxes of the same class that overlap (IoU >= 0.55) are merged; the merged score = average of the
   models' scores (a model that did not see it counts 0). So a defect found by all 4 models scores highest.
 
@@ -113,10 +113,9 @@ LIMITS (please keep in mind)
 MODE m3 (added 4 Dec 2026)
   One logo-aware model: it ignores printed logos, FRAGILE / handling labels and symbols, and it was further trained
   on labelled photos of real crates.
-  The weight file is NOT in this repo. It is sent separately as M3_crate.pt (173,483,849 bytes,
-  sha256 1efe1ac582f6259cbf52b9b22ec4e105dadaf45a316672b964f3d75a45ba6f44).
-  1. Copy M3_crate.pt into   CRATE-DETECTOR-23NOV/models/M3_crate.pt
-     (check: sha256sum models/M3_crate.pt   or in Python: hashlib.sha256(open(p,'rb').read()).hexdigest())
+  The weights are in the repo as parts (models/M3_crate.pt.part00, .part01), joined automatically like the others
+  (whole file: 173,483,849 bytes, sha256 1efe1ac582f6259cbf52b9b22ec4e105dadaf45a316672b964f3d75a45ba6f44).
+  1. git pull (or re-download the repo) so models/M3_crate.pt.part00 and .part01 are there.
   2. In the notebook set     MODE = "m3"      and run CELL 1 as usual. Nothing else changes (predict / report / draw).
   3. It should print:        ready | mode m3 | threshold 0.09496 | ... | models ['M3']
   Threshold: 0.095 is a starting point. If it puts too many boxes on new crates, raise it, e.g.
