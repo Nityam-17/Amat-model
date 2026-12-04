@@ -82,17 +82,6 @@
    "fp16": true,
    "file": "C12_bigdefect_crackboost.pt",
    "about": "Faster R-CNN, big-defect labels + big cracks oversampled"
-  },
-  "M3": {
-   "kind": "frcnn",
-   "sizes": "16,32,64,128,256",
-   "ratios": "0.5,1,2",
-   "topn": "2000,1000",
-   "dets": 100,
-   "fp16": false,
-   "file": "M3_crate.pt",
-   "about": "Logo-aware model (ignores logos, labels, handling symbols), further trained on labelled crate photos (4 Dec)",
-   "sha256": "1efe1ac582f6259cbf52b9b22ec4e105dadaf45a316672b964f3d75a45ba6f44"
   }
  },
  "modes": {
@@ -149,13 +138,6 @@
    "val_damaged_views_found": 71.6,
    "val_healthy_views_flagged": "6/36",
    "ms_per_image_A5000_incl_read": 71
-  },
-  "m3": {
-   "models": [
-    "M3"
-   ],
-   "threshold": 0.09496,
-   "note": "Single logo-aware model trained on crate photos. Threshold 0.095 is a starting point - raise it (e.g. 0.3-0.6) if it puts too many boxes on new crates."
   }
  },
  "drop_classes": [],

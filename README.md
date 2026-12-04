@@ -6,6 +6,8 @@ Detects damage on wooden shipping crates: **Crack, Broken edge, Hole, Scratch, W
 
 **Giving this repo to Claude (or any AI assistant)?** Don't zip the whole repo, because the weights make it 1.2 GB. Give it **`CODE-ONLY-FOR-CLAUDE.zip`** (about 1 MB) instead: all the code, guides and diagrams, without the weights or self-test photos. The model file names are listed in `config.json` and in INTEGRATION-GUIDE.md, section 1. The real weights stay in this repo, and the code loads them from `CRATE-DETECTOR-23NOV/models/` when it runs.
 
+**New (4 Dec 2026): M3, a logo-aware model, in its own folder [`M3/`](M3/).** It has everything in one place (code, config, weights as 2 parts, notebook, self-test). Step-by-step switch guide: **[M3/README-M3.md](M3/README-M3.md)**. To hand it to Claude, give it `M3-CODE-ONLY-FOR-CLAUDE.zip` (small, no weights) or just `M3/README-M3.md`.
+
 **Start here: [INTEGRATION-GUIDE.md](INTEGRATION-GUIDE.md)** covers Databricks setup in one cell, the output format, the verdict JSON, pipeline code and diagrams.
 
 ```python

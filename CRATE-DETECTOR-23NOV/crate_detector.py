@@ -2,7 +2,7 @@
 Crate defect detector - one file, all models, pick with MODE.
 
     from crate_detector import CrateDetector
-    det = CrateDetector("/Workspace/.../CRATE-DETECTOR-23NOV", mode="single")   # or "ensemble", "bigdefect", "single_bigdefect", "m3"
+    det = CrateDetector("/Workspace/.../CRATE-DETECTOR-23NOV", mode="single")   # or "ensemble", "bigdefect", "single_bigdefect"
     out = det.predict("crate.png")       # path, PIL image, or RGB numpy array
     out["crate_flagged"]                 # True if any defect >= threshold
     out["defects"]                       # every box: [{"class": "Crack", "score": 0.91, "box_xyxy": [x0, y0, x1, y1]}, ...]
@@ -16,7 +16,6 @@ Modes (all recall numbers on our validation set, threshold set so <= 6 of 36 hea
   ensemble          4 models (best on ALL sizes)          all 41.7% | big 56.7%         | ~150 ms
   bigdefect         4 models (best on BIG defects)        all 40.8% | big 67.8%         | ~150 ms
   single_bigdefect  1 model  (big-defect model alone)     all 32.3% | big 56.7%         |  ~45 ms
-  m3                1 model  (logo-aware, trained on crate photos; stored as parts like the others)
 Needs: torch, torchvision, numpy, pillow  (+ ultralytics only for mode "ensemble").
 """
 import json, os, collections

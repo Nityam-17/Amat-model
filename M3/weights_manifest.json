@@ -1,0 +1,10 @@
+{
+ "M3_crate.pt": {
+  "bytes": 173483849,
+  "sha256": "1efe1ac582f6259cbf52b9b22ec4e105dadaf45a316672b964f3d75a45ba6f44",
+  "parts": [
+   "models/M3_crate.pt.part00",
+   "models/M3_crate.pt.part01"
+  ]
+ }
+}
