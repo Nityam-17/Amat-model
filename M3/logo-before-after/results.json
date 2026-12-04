@@ -1,0 +1,30 @@
+{
+ "example_1.png": {
+  "before_bigdefect": {
+   "verdict": true,
+   "boxes": 7,
+   "classes": [
+    "Broken edge",
+    "Hole"
+   ]
+  },
+  "after_m3": {
+   "verdict": false,
+   "boxes": 0
+  }
+ },
+ "example_2.png": {
+  "before_bigdefect": {
+   "verdict": true,
+   "boxes": 7,
+   "classes": [
+    "Broken edge",
+    "Hole"
+   ]
+  },
+  "after_m3": {
+   "verdict": false,
+   "boxes": 0
+  }
+ }
+}

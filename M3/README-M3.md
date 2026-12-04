@@ -30,6 +30,7 @@ for an assistant.
 | `run_folder.py` | same from a terminal: a folder of photos → JSON lines (+ drawn boxes) |
 | `selftest.py`, `selftest/` | 3 sample images + expected answers → must print `ALL OK` |
 | `requirements.txt` | torch, torchvision, numpy, pillow |
+| `logo-before-after/` | 2 images: previous model flags markings as damage, M3 on the same image does not (see its README) |
 | `showcase/` | 24 synthetic demo images + the expected M3 output for each (see `showcase/README.md`) |
 
 **The weight file**
