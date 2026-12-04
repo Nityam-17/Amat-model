@@ -1,0 +1,802 @@
+{
+ "showcase_01.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Broken edge",
+    "score": 0.993,
+    "box_xyxy": [
+     202.7,
+     440.4,
+     237.3,
+     492.7
+    ]
+   },
+   {
+    "class": "Water damage",
+    "score": 0.965,
+    "box_xyxy": [
+     212.8,
+     711.5,
+     816.8,
+     826.3
+    ]
+   }
+  ]
+ },
+ "showcase_02.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.999,
+    "box_xyxy": [
+     282.2,
+     508.4,
+     410.0,
+     537.9
+    ]
+   },
+   {
+    "class": "Water damage",
+    "score": 0.997,
+    "box_xyxy": [
+     235.6,
+     632.7,
+     820.3,
+     838.8
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.994,
+    "box_xyxy": [
+     875.3,
+     859.9,
+     888.9,
+     898.1
+    ]
+   }
+  ]
+ },
+ "showcase_03.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.999,
+    "box_xyxy": [
+     477.7,
+     575.7,
+     532.8,
+     642.6
+    ]
+   },
+   {
+    "class": "Crack",
+    "score": 0.988,
+    "box_xyxy": [
+     234.1,
+     257.6,
+     247.0,
+     275.0
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.985,
+    "box_xyxy": [
+     306.9,
+     715.9,
+     721.6,
+     912.9
+    ]
+   }
+  ]
+ },
+ "showcase_04.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Crack",
+    "score": 0.999,
+    "box_xyxy": [
+     497.4,
+     425.7,
+     520.5,
+     454.2
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.998,
+    "box_xyxy": [
+     295.1,
+     502.5,
+     317.2,
+     577.5
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     547.4,
+     539.4,
+     703.5,
+     609.6
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.995,
+    "box_xyxy": [
+     106.9,
+     750.2,
+     120.1,
+     769.9
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.977,
+    "box_xyxy": [
+     679.3,
+     500.1,
+     687.1,
+     508.9
+    ]
+   }
+  ]
+ },
+ "showcase_05.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Hole",
+    "score": 0.998,
+    "box_xyxy": [
+     172.2,
+     483.8,
+     182.8,
+     500.0
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.995,
+    "box_xyxy": [
+     145.3,
+     678.1,
+     492.9,
+     794.2
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.994,
+    "box_xyxy": [
+     637.2,
+     516.4,
+     716.6,
+     533.0
+    ]
+   }
+  ]
+ },
+ "showcase_06.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Broken edge",
+    "score": 0.999,
+    "box_xyxy": [
+     110.9,
+     699.2,
+     122.3,
+     734.1
+    ]
+   },
+   {
+    "class": "Water damage",
+    "score": 0.998,
+    "box_xyxy": [
+     251.7,
+     397.4,
+     856.2,
+     833.6
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     821.9,
+     850.3,
+     845.6,
+     874.4
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.997,
+    "box_xyxy": [
+     182.1,
+     166.7,
+     206.4,
+     174.8
+    ]
+   }
+  ]
+ },
+ "showcase_07.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Broken edge",
+    "score": 0.998,
+    "box_xyxy": [
+     700.8,
+     823.8,
+     781.7,
+     860.5
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     128.6,
+     594.0,
+     138.3,
+     600.2
+    ]
+   },
+   {
+    "class": "Hole",
+    "score": 0.992,
+    "box_xyxy": [
+     507.8,
+     512.0,
+     519.1,
+     526.2
+    ]
+   }
+  ]
+ },
+ "showcase_08.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     312.2,
+     388.5,
+     428.3,
+     437.9
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.996,
+    "box_xyxy": [
+     490.1,
+     462.5,
+     557.3,
+     528.7
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.973,
+    "box_xyxy": [
+     287.6,
+     646.1,
+     752.2,
+     864.2
+    ]
+   }
+  ]
+ },
+ "showcase_09.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.999,
+    "box_xyxy": [
+     441.6,
+     323.4,
+     495.9,
+     351.5
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.999,
+    "box_xyxy": [
+     600.1,
+     912.8,
+     648.2,
+     924.0
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     629.9,
+     538.3,
+     674.1,
+     554.8
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.995,
+    "box_xyxy": [
+     292.7,
+     802.0,
+     734.9,
+     869.5
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.952,
+    "box_xyxy": [
+     576.9,
+     486.3,
+     610.0,
+     493.4
+    ]
+   }
+  ]
+ },
+ "showcase_10.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Crack",
+    "score": 0.999,
+    "box_xyxy": [
+     297.4,
+     667.1,
+     729.0,
+     753.2
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.995,
+    "box_xyxy": [
+     648.3,
+     382.3,
+     681.8,
+     548.5
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.989,
+    "box_xyxy": [
+     766.6,
+     594.7,
+     819.4,
+     598.6
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.983,
+    "box_xyxy": [
+     495.4,
+     535.5,
+     510.8,
+     563.2
+    ]
+   }
+  ]
+ },
+ "showcase_11.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Crack",
+    "score": 0.999,
+    "box_xyxy": [
+     264.1,
+     671.6,
+     456.0,
+     728.9
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.998,
+    "box_xyxy": [
+     530.4,
+     492.3,
+     661.8,
+     513.8
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.995,
+    "box_xyxy": [
+     539.1,
+     390.9,
+     587.1,
+     398.0
+    ]
+   }
+  ]
+ },
+ "showcase_12.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Broken edge",
+    "score": 0.998,
+    "box_xyxy": [
+     788.9,
+     95.9,
+     838.6,
+     106.4
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.998,
+    "box_xyxy": [
+     210.7,
+     95.9,
+     246.7,
+     106.1
+    ]
+   },
+   {
+    "class": "Dent",
+    "score": 0.996,
+    "box_xyxy": [
+     314.8,
+     685.4,
+     690.6,
+     807.6
+    ]
+   }
+  ]
+ },
+ "showcase_13.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Crack",
+    "score": 0.999,
+    "box_xyxy": [
+     143.3,
+     676.6,
+     846.4,
+     857.3
+    ]
+   }
+  ]
+ },
+ "showcase_14.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Broken edge",
+    "score": 0.999,
+    "box_xyxy": [
+     805.7,
+     767.6,
+     817.9,
+     804.3
+    ]
+   },
+   {
+    "class": "Water damage",
+    "score": 0.999,
+    "box_xyxy": [
+     350.5,
+     293.6,
+     679.5,
+     844.6
+    ]
+   }
+  ]
+ },
+ "showcase_15.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Water damage",
+    "score": 0.999,
+    "box_xyxy": [
+     389.7,
+     380.6,
+     624.7,
+     893.8
+    ]
+   },
+   {
+    "class": "Crack",
+    "score": 0.996,
+    "box_xyxy": [
+     656.9,
+     84.3,
+     663.0,
+     94.6
+    ]
+   }
+  ]
+ },
+ "showcase_16.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Broken edge",
+    "score": 0.996,
+    "box_xyxy": [
+     547.7,
+     319.0,
+     562.5,
+     333.1
+    ]
+   },
+   {
+    "class": "Water damage",
+    "score": 0.996,
+    "box_xyxy": [
+     241.8,
+     377.4,
+     445.0,
+     765.0
+    ]
+   }
+  ]
+ },
+ "showcase_17.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     333.8,
+     249.1,
+     366.9,
+     283.8
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.996,
+    "box_xyxy": [
+     568.5,
+     469.7,
+     703.8,
+     489.0
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.972,
+    "box_xyxy": [
+     355.5,
+     439.2,
+     441.1,
+     449.4
+    ]
+   }
+  ]
+ },
+ "showcase_18.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.999,
+    "box_xyxy": [
+     383.4,
+     457.5,
+     433.2,
+     494.0
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.999,
+    "box_xyxy": [
+     345.6,
+     565.4,
+     375.7,
+     745.6
+    ]
+   }
+  ]
+ },
+ "showcase_19.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Dent",
+    "score": 0.995,
+    "box_xyxy": [
+     278.6,
+     592.3,
+     761.3,
+     799.6
+    ]
+   }
+  ]
+ },
+ "showcase_20.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Water damage",
+    "score": 0.978,
+    "box_xyxy": [
+     231.7,
+     751.4,
+     803.4,
+     814.2
+    ]
+   }
+  ]
+ },
+ "showcase_21.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Hole",
+    "score": 0.998,
+    "box_xyxy": [
+     308.4,
+     400.2,
+     326.9,
+     485.7
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.996,
+    "box_xyxy": [
+     539.2,
+     723.6,
+     561.3,
+     732.2
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.985,
+    "box_xyxy": [
+     523.7,
+     596.9,
+     531.0,
+     603.6
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.973,
+    "box_xyxy": [
+     500.0,
+     261.5,
+     519.4,
+     296.1
+    ]
+   }
+  ]
+ },
+ "showcase_22.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.999,
+    "box_xyxy": [
+     139.4,
+     626.5,
+     910.5,
+     764.4
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     497.4,
+     316.2,
+     558.2,
+     381.7
+    ]
+   },
+   {
+    "class": "Crack",
+    "score": 0.223,
+    "box_xyxy": [
+     919.4,
+     497.2,
+     938.3,
+     565.1
+    ]
+   }
+  ]
+ },
+ "showcase_23.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Crack",
+    "score": 0.993,
+    "box_xyxy": [
+     517.4,
+     928.7,
+     558.4,
+     952.9
+    ]
+   },
+   {
+    "class": "Broken edge",
+    "score": 0.671,
+    "box_xyxy": [
+     226.0,
+     687.6,
+     819.0,
+     865.9
+    ]
+   }
+  ]
+ },
+ "showcase_24.png": {
+  "verdict": "DAMAGE_DETECTED",
+  "damage_areas": [
+   {
+    "class": "Scratch",
+    "score": 0.998,
+    "box_xyxy": [
+     335.6,
+     479.2,
+     580.7,
+     832.4
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.997,
+    "box_xyxy": [
+     550.8,
+     439.1,
+     577.7,
+     448.1
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.996,
+    "box_xyxy": [
+     559.3,
+     299.9,
+     592.2,
+     361.5
+    ]
+   },
+   {
+    "class": "Scratch",
+    "score": 0.114,
+    "box_xyxy": [
+     497.4,
+     229.8,
+     517.4,
+     248.6
+    ]
+   }
+  ]
+ }
+}

@@ -30,6 +30,7 @@ for an assistant.
 | `run_folder.py` | same from a terminal: a folder of photos → JSON lines (+ drawn boxes) |
 | `selftest.py`, `selftest/` | 3 sample images + expected answers → must print `ALL OK` |
 | `requirements.txt` | torch, torchvision, numpy, pillow |
+| `showcase/` | 24 synthetic demo images + the expected M3 output for each (see `showcase/README.md`) |
 
 **The weight file**
 
@@ -144,6 +145,12 @@ Keep `THRESHOLD = None` (it uses 0.09496 from config.json). Leave `DROP_CLASSES`
 **Rollback:** set `DAMAGE_MODE = "bigdefect"` again. Nothing was removed, so the old mode still works.
 
 ---
+
+## 4b. Demo images
+
+`showcase/images/` has 24 synthetic crate images that M3 handles cleanly, and `showcase/expected-output/` has what it should draw.
+After CELL 1, run the loop in `showcase/README.md` to show them, or from a terminal:
+`python run_folder.py . showcase/images showcase-results.jsonl --draw showcase-drawn/`.
 
 ## 5. Threshold (how many boxes)
 
